@@ -24,6 +24,7 @@
 | [0217-contains-duplicate](https://github.com/priyanka91722/problems/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/priyanka91722/problems/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/priyanka91722/problems/tree/master/0349-intersection-of-two-arrays) |
+| [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/priyanka91722/problems/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 ## Array
 |  |
 | ------- |
@@ -35,6 +36,7 @@
 | [0217-contains-duplicate](https://github.com/priyanka91722/problems/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/priyanka91722/problems/tree/master/0238-product-of-array-except-self) |
 | [0349-intersection-of-two-arrays](https://github.com/priyanka91722/problems/tree/master/0349-intersection-of-two-arrays) |
+| [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/priyanka91722/problems/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
 | [1672-richest-customer-wealth](https://github.com/priyanka91722/problems/tree/master/1672-richest-customer-wealth) |
 | [1929-concatenation-of-array](https://github.com/priyanka91722/problems/tree/master/1929-concatenation-of-array) |
 ## Math
