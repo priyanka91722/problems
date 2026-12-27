@@ -34,6 +34,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/priyanka91722/problems/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/priyanka91722/problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0169-majority-element](https://github.com/priyanka91722/problems/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/priyanka91722/problems/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/priyanka91722/problems/tree/master/0217-contains-duplicate) |
 | [0238-product-of-array-except-self](https://github.com/priyanka91722/problems/tree/master/0238-product-of-array-except-self) |
 | [0349-intersection-of-two-arrays](https://github.com/priyanka91722/problems/tree/master/0349-intersection-of-two-arrays) |
@@ -44,6 +45,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/priyanka91722/problems/tree/master/0009-palindrome-number) |
+| [0189-rotate-array](https://github.com/priyanka91722/problems/tree/master/0189-rotate-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -52,6 +54,7 @@
 | [0125-valid-palindrome](https://github.com/priyanka91722/problems/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/priyanka91722/problems/tree/master/0151-reverse-words-in-a-string) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/priyanka91722/problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0189-rotate-array](https://github.com/priyanka91722/problems/tree/master/0189-rotate-array) |
 | [0349-intersection-of-two-arrays](https://github.com/priyanka91722/problems/tree/master/0349-intersection-of-two-arrays) |
 ## Binary Search
 |  |
