@@ -57,6 +57,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/priyanka91722/problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0189-rotate-array](https://github.com/priyanka91722/problems/tree/master/0189-rotate-array) |
 | [0349-intersection-of-two-arrays](https://github.com/priyanka91722/problems/tree/master/0349-intersection-of-two-arrays) |
+| [0876-middle-of-the-linked-list](https://github.com/priyanka91722/problems/tree/master/0876-middle-of-the-linked-list) |
 ## Binary Search
 |  |
 | ------- |
@@ -101,6 +102,7 @@
 |  |
 | ------- |
 | [0206-reverse-linked-list](https://github.com/priyanka91722/problems/tree/master/0206-reverse-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/priyanka91722/problems/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
 | ------- |
