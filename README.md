@@ -8,6 +8,7 @@
 | [0141-linked-list-cycle](https://github.com/priyanka91722/problems/tree/master/0141-linked-list-cycle) |
 | [0169-majority-element](https://github.com/priyanka91722/problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/priyanka91722/problems/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/priyanka91722/problems/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/priyanka91722/problems/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/priyanka91722/problems/tree/master/0349-intersection-of-two-arrays) |
 | [0387-first-unique-character-in-a-string](https://github.com/priyanka91722/problems/tree/master/0387-first-unique-character-in-a-string) |
@@ -23,6 +24,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/priyanka91722/problems/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/priyanka91722/problems/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/priyanka91722/problems/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/priyanka91722/problems/tree/master/0242-valid-anagram) |
 | [0349-intersection-of-two-arrays](https://github.com/priyanka91722/problems/tree/master/0349-intersection-of-two-arrays) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/priyanka91722/problems/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
@@ -38,6 +40,7 @@
 | [0169-majority-element](https://github.com/priyanka91722/problems/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/priyanka91722/problems/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/priyanka91722/problems/tree/master/0217-contains-duplicate) |
+| [0229-majority-element-ii](https://github.com/priyanka91722/problems/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/priyanka91722/problems/tree/master/0238-product-of-array-except-self) |
 | [0349-intersection-of-two-arrays](https://github.com/priyanka91722/problems/tree/master/0349-intersection-of-two-arrays) |
 | [1491-average-salary-excluding-the-minimum-and-maximum-salary](https://github.com/priyanka91722/problems/tree/master/1491-average-salary-excluding-the-minimum-and-maximum-salary) |
@@ -88,11 +91,13 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/priyanka91722/problems/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/priyanka91722/problems/tree/master/0229-majority-element-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/priyanka91722/problems/tree/master/0387-first-unique-character-in-a-string) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/priyanka91722/problems/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/priyanka91722/problems/tree/master/0229-majority-element-ii) |
 ## Prefix Sum
 |  |
 | ------- |
